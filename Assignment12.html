@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../fontawesome-free-7.3.1-web (1)/fontawesome-free-7.3.1-web/css/all.css">
+    <style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: cursive;
+ }
+   .container{
+    width:100%;
+    height:100vh;
+ }
+    .hero{
+     width:100%;
+     height:430px;
+     background-image:url("images/ab.png");
+     background-size: cover;
+     background-repeat: no-repeat;
+     justify-items: center;
+     position: relative;
+
+ }
+    .hero .overlay{
+     width:100%;
+     height:100%;
+     background-color: rgba(0,0,0,0.5);
+     position:relative;
+     text-align: center;
+     align-content: center;
+     color:white;
+    
+ }
+ .contact-us{
+    width:100%;
+    height:450px;
+    display: flex;
+    justify-content: space-evenly;
+
+ }
+    .contact-us .map{
+     width:50%;
+     height:100%;
+ }
+   .contact-us .map iframe{
+    width:100%;
+    height:100%;
+ }
+    .contact-us .meetus{
+        margin-left: 20px;
+ }
+    .contact-us .contactform{
+    width:45%;
+    height:100%;
+    background-color: lightgray;
+    padding: 30px;
+ }
+    .form{
+    width:100%;
+    height:100%;
+    padding:50px;
+ }
+    input{
+    width:100%;
+    height:30px;
+    margin-bottom:20px;
+}
+    .texture, input::placeholder{
+    color: grey;
+    padding: 5px;
+}
+    .contact-us button{
+    background-color: blue;
+    color:white;
+    height:30px;
+    width:100px;
+    border-radius: 50px;
+    margin-top: 30px;
+}
+    .meetus{
+    width:50%;
+    height:100%;
+    margin:auto;
+    padding:30px;   
+}
+    .contactform h2, .meetus h2{
+     font-size: 40px;
+     margin-bottom: 10px;
+}
+.meetus i{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+    .nav{
+    width:100%;
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    z-index:2;
+}
+    .nav .logo,.menu{
+    font-size: 20px;
+    color:white;
+    margin-top: 0px;
+}
+    .nav .menu a{
+    padding:10px;
+    text-decoration: none;
+    color: white;
+    margin-right: 10px;
+}
+    .active{
+    background-color: darkslategrey;
+    border-radius: 50px;
+}
+</style>
+</head>
+<body>
+    <div class="container">
+    <section class="hero">
+    <div class="nav">
+    <div class="logo">Logo</div>
+    <div class="menu">
+        <a href="#">Our Work</a>
+        <a href="#">About</a>
+        <a href="#">News</a>
+        <a href="#"class="active">Contact</a>
+    </div>
+    </div>
+    <div class="overlay">
+        <h1>Contact Us</h1>
+    </div>
+    </section>
+    <section class="contact-us">
+    <div class="map">
+        <iframe src="images\map.png"></iframe>
+    </div>
+    <div class="meetus">
+        <h2>Meet Us</h2>
+        <i class="fa-solid fa-phone"></i> &nbsp;&nbsp;+91 9999999999
+        <br>
+        <i class="fa-solid fa-at"></i>  &nbsp;&nbsp;contact@admin.com
+        <br>
+        <i class="fa-solid fa-location-dot"></i>  &nbsp;&nbsp;1/2,civil line, Ajmer 
+    </div>
+    <div class="contactform">
+        <form action="#"style="display:flex; flex-direction:column;">
+        <h2>Contact</h2>
+        <input type ="text" placeholder="Name">
+        <textarea name="" id="" placeholder="message" rows="10"></textarea>
+        <button>Send</button>
+    </form>
+    </div>
+    </section>
+    </div>
+</body>
+</html>

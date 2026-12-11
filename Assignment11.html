@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: o;
+            margin: 0;
+        }
+        .main{
+            background-color: lightgray;
+            width:100%;
+            height:100vh;
+            padding:40px;
+            color:white;
+            font-weight: bold;
+            text-align:center;
+        }
+    h1{
+        align-content: center;
+        color:black;
+    }
+    .sub{
+        justify-items: center;
+        padding: 50px;
+        display: flex;
+        justify-content: space-evenly;
+        
+    }
+    .box{
+        display: flex;
+        border:2px;
+        border-radius: 20px;
+    }
+    .changecolor{
+        width:100px;
+        height:100px;
+        animation-name: changecolor;
+        border-color: solid white;
+        background-color: blueviolet;
+        position: relative;
+        animation-duration: 1s;
+        border-radius: 8px;
+        animation-iteration-count: infinite;
+        align-content: center;
+        
+    }
+    .move{
+        width:100px;
+        height:100px;
+        animation-name: move;
+        border-color: solid white;
+        background-color: rgb(194,34,69);
+        position: relative;
+        animation-duration: 2s;
+        border-radius: 8px;
+        animation-iteration-count: infinite;
+        align-content: center;
+
+    }
+    .rotate{
+        width:100px;
+        height:100px;
+        animation-name: circle;
+        background-color: blueviolet;
+        position: relative;
+        justify-self: center;
+        animation-duration: 1s;
+        border-radius: 50%;
+        animation-iteration-count: infinite;
+        align-content: center;
+
+    }
+    .pulse{
+        width:100px;
+        height:100px;
+        animation-name: pulse;
+        border-color: solid white;
+        background-color: rgb(213,216,19);
+        position: relative;
+        animation-duration: 1s;
+        border-radius: 8px;
+        animation-iteration-count: infinite;
+        align-content: center;
+
+    }
+    .fade{
+        width:100px;
+        height:100px;
+        animation-name: fade;
+        border-color: solid white;
+        background-color: rgb(168,84,84);
+        position: relative;
+        animation-duration: 7s;
+        border-radius: 8px;
+        animation-iteration-count: infinite;
+        align-content: center;
+
+    }
+    .circle{
+        width:100px;
+        height:100px;
+        animation-name: circle;
+        border:10px solid darkgrey;
+        border-top: 10px solid blue;
+        position: relative;
+        animation-duration: 2s;
+        border-radius: 50%;
+        animation-iteration-count: infinite;
+        align-content: center;
+
+    }
+
+    .sub2{
+        width: 400px;
+        height: 400px;
+        display: flex;
+        text-align: center;
+        align-content: center;
+        position: relative;
+        border: 3px dashed black;
+        justify-content: space-evenly;
+    }
+    .box-1{
+        display: flex;
+        width: 40px;
+        height: 40px;
+        background-color:blue;
+        justify-content: space-evenly;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+        animation-name: squarepath;
+        position: absolute;
+    }
+    .google{
+        width: 50px;
+        height: 50px;
+        background-color: black;
+        border-radius: 50%;
+        align-self: center;
+        animation-name: google;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+    }
+    @keyframes google {
+        from{
+            transform: translateY(-10px);
+        }
+        to{
+            transform: translateY(0px);
+        }
+    }
+
+    @keyframes changecolor{
+        from{
+            background-color: blueviolet;
+        }
+        to{
+            background-color: cadetblue;
+        }
+    }
+    @keyframes move{
+    from{
+        left:0px;
+        top:0px;
+    }
+    to{
+        right:4px;
+        top:0;
+    }
+    }
+    @keyframes rotate{
+        from{
+            transform: rotate(0deg);
+        }
+        to{
+            transform:rotate(360deg);
+        }
+    }
+    @keyframes pulse{
+        from{
+            transform:scale(0%)
+        }
+        to{
+            transform: scale(100%);
+        }
+    }
+    @keyframes fade{
+    from{
+    opacity: 100%;
+        }
+    to{
+    opacity: 0%;
+    }
+    }
+    @keyframes circle{
+     from{
+        transform:rotate(0deg);
+     }
+     to{
+        transform: rotate(360deg);    
+    }
+     }
+     @keyframes squarepath{
+     0%{
+       left:0px;
+       top: 0px;
+     }
+     25%{
+        left: 360px;
+       top: 0px;
+     }
+     50%{
+        left: 360px;
+        top: 360px;
+     }
+     75%{
+        top: 360px;
+        left: 0px;
+     }
+     100%{
+         left: 0px;
+       top: 0px;
+     }
+   } 
+
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <h1>CSS Animation Examples</h1>
+        <div class="sub">
+        
+        <div class="changecolor">Color</div>
+        <div class="move">Move</div>
+        <div class="rotate">Rotate</div>
+        <div class="pulse">Pulse</div>
+        <div class="fade">Fade</div>
+        <div class="circle"></div>
+        </div>
+        <hr>
+        <div class="sub">
+        <div>
+            <h1>Google Animation</h1>
+            <div class="sub2">
+            <div class="google" style="animation-delay: 0.1s; background-color: red;"></div>
+            <div class="google"style="animation-delay: 0.3s; background-color: orange ;"></div>
+            <div class="google"style="animation-delay: 0.5s; background-color: yellow;"></div>
+            <div class="google"style="animation-delay: 0.7s; background-color: yellowgreen;"></div>
+            <div class="google"style="animation-delay: 0.9s; background-color: darkslategray;"></div>
+        </div>
+        </div>
+        <div>
+            <h1>Square Path Animation</h1>
+            <div class="sub2">
+            <div class="box-1"></div>
+    
+        </div>
+        </div>
+        </div>           
+    </div>
+</body>
+</html>
